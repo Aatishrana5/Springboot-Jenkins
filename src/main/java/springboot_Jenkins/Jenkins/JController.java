@@ -17,4 +17,9 @@ public class JController {
 		return "Contact us at 7223999341";
 	
 }
+	@RequestMapping("/")
+	public String getMessage()
+	{
+		return "Welcome Aatish";
+	}
 }
